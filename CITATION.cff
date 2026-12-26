@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these data or figures, please cite the working paper."
+message: "If you use these data or figures, please cite the study."
 title: "Piața advertorialelor din România în 2025 și 2026 după datele Articole PSK"
 type: dataset
 authors:
@@ -7,8 +7,10 @@ authors:
     given-names: "Marius"
     affiliation: "Articole PSK (PSK Solution SRL)"
 date-released: 2026-12-26
-version: "1.0"
+version: "2.0"
 license: CC-BY-4.0
+url: "https://articole.psk.ro/blog/studiu-piata-advertorialelor-2026"
+repository-code: "https://github.com/mursei/piata-advertorialelor-romania-2026"
 keywords:
   - advertorial
   - sponsored content
@@ -17,6 +19,7 @@ keywords:
   - advertising prices
   - Domain Rating
 abstract: >-
-  Comparison of 15,635 completed orders for sponsored articles on one Romanian marketplace,
-  1 January to 24 December 2025 and 2026, and a description of its catalogue of 2,117 publications.
+  Comparison of 15,622 orders for sponsored articles completed on one Romanian marketplace
+  between 1 January and 24 December in 2025 and in 2026, by article topic, publication category, price and
+  Domain Rating, and a description of its catalogue of 2,117 publications.
   Aggregated percentages and indices only.
